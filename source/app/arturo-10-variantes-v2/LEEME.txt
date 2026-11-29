@@ -1,0 +1,34 @@
+REY ARTURO PENDRAGÓN — DIEZ VARIANTES PERSONALES
+Fecha: 26 de noviembre de 2026
+
+REFERENCIA
+https://mylserena.cl/rey-arturo-pendragon-rework-lpb-40-real
+LPB4 — 071/320 R. Aliado Caballero. Fuerza 4, coste 4.
+La imagen comercial de referencia se conserva como referencia-arturo-rework-lpb40.jpg.
+
+CONTENIDO
+Diez imágenes independientes, generadas mediante la herramienta integrada image_gen, una llamada por variante. Los archivos *-original.png conservan la resolución nativa entregada por el generador.
+Los archivos *-4k-reescalado.png son exportaciones con 3840 píxeles de alto y anchura proporcional, ampliadas mediante interpolación bicúbica de alta calidad. NO son generaciones nativas en 4K; la ampliación no incorpora detalle nuevo.
+Las dimensiones originales y exportadas se registran en dimensiones-verificadas.json.
+El conjunto completo de instrucciones de generación se conserva en prompts-y-referencia.json.
+
+ESTILOS
+01 Fantasía medieval hiperrealista
+02 Fantasía oscura
+03 Ilustración épica cinematográfica
+04 Pintura mitológica clásica
+05 Full art premium
+06 Caricatura de colección
+07 Cómic / novela gráfica
+08 Cel-shading / cartoon épico
+09 Anime premium
+10 Híbrido de pintura y cómic
+
+TEXTO BASE TRANSCRITO DE LA REFERENCIA
+Única. Tus demás Aliados de raza Caballero ganan 2 a la fuerza. Cuando entra en juego, puedes jugar un Aliado o Arma de coste 2 o menos de tu Cementerio sin pagar su coste. En cada Fase de Agrupación, tu oponente bota 2 cartas.
+
+ALCANCE GRÁFICO
+Diseños personalizados completos del frente de la carta, con arte y marco alternativos. Los textos de estas imágenes están rasterizados.
+Las proporciones nativas varían entre versiones y se conservaron al exportar para no deformar el arte. No incluyen sangrado ni reverso. Para una tirada física, adaptar la opción elegida a la plantilla de corte de la imprenta y componer el texto editable.
+Los reflejos dorados representados son parte de la ilustración, no un acabado físico de foil.
+

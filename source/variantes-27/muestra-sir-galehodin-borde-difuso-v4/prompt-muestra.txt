@@ -1,0 +1,16 @@
+LOCALIZED BORDER TEXTURE CHANGE ONLY.
+
+IMAGE 1 is the CURRENT APPROVED Sir Galehodin zombie card to EDIT. Keep ALL its newest design corrections: original simple red shield WHITE 2, original gold cost orb WHITE 3, small Caballero below force, left vertical title at approved mid-height, centered/slightly smaller ability text, and small vertical © SALO S.A. TODOS LOS DERECHOS RESERVADOS printed directly over the ART on right with NO white strip.
+IMAGE 2 is ONLY the reference for the DIFFUSE SOFT MISTY EDGE TEXTURE. Do NOT copy its old ornate number icons, old rules alignment or absent copyright.
+
+USER REQUEST: replace the hard narrow luminous white perimeter line of image1 with the genuinely DIFFUSE SMOKY WHITE VIGNETTE of image2. The border should look like a soft cloud/fog gently fading INTO the illustration, not like a crisp rounded rectangle, neon tube, bright stroke or physical rim. REMOVE the distinct bright 1–3px outline entirely. Use a gradual low-contrast feathered white/silver mist over about 25–35px at the 1060px input width, organically textured as in image2. The density fades smoothly and progressively toward the interior; no visible straight inner boundary or sharply defined outer white stroke. The photographic artwork blends seamlessly into the edge. Keep the average fog width/intensity consistent around all TOP/BOTTOM/LEFT/RIGHT edges and rounded corners, without one side receiving an extra white margin. Do not make the white fog very wide or opaque; match the delicate diffuse feeling of image2 rather than a wide solid border.
+
+CRITICAL on the RIGHT: the vertical copyright text stays superimposed directly over the actual blue cloak/artwork, with the same discreet small white thin lettering and subtle dark outline. NO separate white strip, no backing, no added padding, no bleaching or increased fog behind it. The right border must have the SAME mist width as the left. Keep the text in its current near-edge position.
+
+No change to ANY OTHER element: illustration detail, zombie face/hair, lance, blue-gold lion shield, night castle, colored light effects only in artwork; approved middle-height left title SIR GALEHODIN; force2/cost3 original-style icons; Caballero label; original flavor text; bottom softly integrated ivory panel with balanced THREE-LINE centered ability and purple dragon badge inside right; small isolated gold corner flourishes; bottom ILUSTRADOR: MUNRRAK and CRPB26 · 10/144.
+Keep ability exactly:
+"Sólo puedes tener un Sir Galehodin en juego."
+"Mientras este Aliado esté en juego, jugar"
+"Aliados Sir te cuesta 1 Oro menos."
+Preserve copyright wording exactly "© SALO S.A. TODOS LOS DERECHOS RESERVADOS".
+Do not add a metal frame, type stripe, plaque or any new text. Same complete flat portrait card, same aspect and content. Only convert the overly defined white rim into a softer, mistier, diffuse blend.

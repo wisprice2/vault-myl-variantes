@@ -1,0 +1,1392 @@
+{
+  "project": "myl-variantes",
+  "checkedAt": "2026-11-29",
+  "files": [
+    {
+      "path": "app/arturo-10-variantes-v2/01-medieval-hiperrealista-4k-reescalado.png",
+      "bytes": 27064348,
+      "sha256": "4772295652a2a798f2f0db48aefd562fb7c7bdba2570320b5ae8ccee1bd679d6"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/01-medieval-hiperrealista-original.png",
+      "bytes": 3581978,
+      "sha256": "83d2113fc12c85a9357225f829e15acbf7177b1a1df160aaf6d52e5ea97cbc88"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/02-fantasia-oscura-4k-reescalado.png",
+      "bytes": 25798602,
+      "sha256": "05842a608b650fbed865e80b57bd6c96f32c08b30482fe657bf9a6c09d02606a"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/02-fantasia-oscura-original.png",
+      "bytes": 3382750,
+      "sha256": "024f9745921df2016d5562433d0ba55da905c8b7a1887969fecaa056fc1aa257"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/03-epica-cinematografica-4k-reescalado.png",
+      "bytes": 23181875,
+      "sha256": "3f46ce50fb936067b6e78f7875ed805eecc7998bde7ab6491efd81670643fc0f"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/03-epica-cinematografica-original.png",
+      "bytes": 3258921,
+      "sha256": "ed0d8d50662977b9b54d7f797e9c6f4bcf7ff642f7d7b8cc1b4e3564bcd28ed5"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/04-pintura-mitologica-4k-reescalado.png",
+      "bytes": 28220217,
+      "sha256": "aa43221d6d2f8281a7992ab065758db093782b97608be83c8dbc15611d92365c"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/04-pintura-mitologica-original.png",
+      "bytes": 3374418,
+      "sha256": "7c9c13464ed613becce2316969708aef03323af6af17cf9a6d5584ebf4458b1d"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/05-full-art-premium-4k-reescalado.png",
+      "bytes": 26955390,
+      "sha256": "744ed6ee2b1138364670055b8e09a660414ea3c3d9ed88ed0aba61fa8286b774"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/05-full-art-premium-original.png",
+      "bytes": 3241558,
+      "sha256": "f16b1fa84aa991a08b74fc31a4ae76929fca035514dca240ddacfc7c0763a10f"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/06-caricatura-premium-4k-reescalado.png",
+      "bytes": 26522914,
+      "sha256": "dcf54903d7b567fd88f17f924dfb924832c2560eeb618171d8baa2a2f2c1f325"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/06-caricatura-premium-original.png",
+      "bytes": 3320565,
+      "sha256": "1cdd9c311f33cf5726b8cd673df9f91ee7d75681aacd9d8ba1fafc44a47b85b0"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/07-comic-novela-grafica-4k-reescalado.png",
+      "bytes": 26839880,
+      "sha256": "63f86444ace7cceae5f1822e59e1e3f1f9eb590f35f3e283e754a45c44ad6457"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/07-comic-novela-grafica-original.png",
+      "bytes": 4011198,
+      "sha256": "844b93d861188d889cc926d4aa1aa5b7eafda5b518bec16dc72ea454a80a5d86"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/08-cel-shading-cartoon-4k-reescalado.png",
+      "bytes": 22896403,
+      "sha256": "34f8454662de366a2ec6cdd9665f6de6d0583b293f9e47df3502f63aa2d4abe6"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/08-cel-shading-cartoon-original.png",
+      "bytes": 2849274,
+      "sha256": "bbf87ec613d99a95a744814790c7f555a495ef4bafbd7326b56d25ea7dee3eea"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/09-anime-premium-4k-reescalado.png",
+      "bytes": 26137182,
+      "sha256": "d48cca3b213883663d1b612d491ce75c7c00ef137e108926a3e76c27e2d45098"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/09-anime-premium-original.png",
+      "bytes": 3266310,
+      "sha256": "7e9532a2a5b068ea3f507f7f91b4202fe1f2e7e261e1a56a72feca6d73ead885"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/10-hibrido-premium-4k-reescalado.png",
+      "bytes": 26041233,
+      "sha256": "e57081e57ba8e085f8e27ef547c87aedb068d8c955cc823ffa1799c4a16b8dbf"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/10-hibrido-premium-original.png",
+      "bytes": 3260347,
+      "sha256": "6035c005496bd96bd21b9dce551bd03a1a33cb32cb4ca309efda539adfae23bf"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/dimensiones-verificadas.json",
+      "bytes": 6434,
+      "sha256": "55c9e649b543c84f1ec0ff70ad661b1814c72ce9e6783277aca036062a9f9549"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/exportar-resolucion.ps1",
+      "bytes": 2948,
+      "sha256": "6d66961b2ead7f64946bd16c16b999ec3d8bd68b3f35bd21544fd007da36aaf0"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/LEEME.txt",
+      "bytes": 2010,
+      "sha256": "b084b9fa73d7adc169df69fa82c563f4b35f84b655cf8a4924e10ceab61c0a13"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/manifest-exportacion.json",
+      "bytes": 5623,
+      "sha256": "6c1cc94e83c6c6da686cc2d49ce87a55861dbbc51af78dea62f2ce98b9bc025e"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/prompts-y-referencia.json",
+      "bytes": 31051,
+      "sha256": "2a5ff30b41d29abace63a25624b3586998a61c115d8f6cce04207addf16549c8"
+    },
+    {
+      "path": "app/arturo-10-variantes-v2/referencia-arturo-rework-lpb40.jpg",
+      "bytes": 87036,
+      "sha256": "79f358eafc9b4faf1aaebf5df59265765471fa8427df0d27739788d0442f8813"
+    },
+    {
+      "path": "app/arturo-mitologico-brillos-v5/dimensiones-verificadas.json",
+      "bytes": 693,
+      "sha256": "3e2d92f3e6e5ada9941e8e6994a5f3a1ee25cc1f0df2e28cc62e68c4f9007d4a"
+    },
+    {
+      "path": "app/arturo-mitologico-brillos-v5/manifest-exportacion.json",
+      "bytes": 640,
+      "sha256": "db5f3984f89fe50e33b16d1eb8e4086291c96d5854352e7645835322a184b957"
+    },
+    {
+      "path": "app/arturo-mitologico-brillos-v5/prompt-brillos.txt",
+      "bytes": 2481,
+      "sha256": "0efb6c890f923cfa6b84eef80a293a88489b2b6c50be21540758727064caf242"
+    },
+    {
+      "path": "app/arturo-mitologico-brillos-v5/rey-arturo-mitologico-brillos-v5-4k-reescalado.png",
+      "bytes": 27422168,
+      "sha256": "dc3532a85185f2e0e83e805fbef6886028d3b94fd0ea061fdd09a3a0ceee8973"
+    },
+    {
+      "path": "app/arturo-mitologico-brillos-v5/rey-arturo-mitologico-brillos-v5-original.png",
+      "bytes": 3623545,
+      "sha256": "4cee0832477b78e654f3af7dc952759e11df42aab1dbcecac3831b0ac0abf94a"
+    },
+    {
+      "path": "app/arturo-mitologico-munrrak-v4/dimensiones-verificadas.json",
+      "bytes": 707,
+      "sha256": "1902fa069a33a51acf606038207dd3e322d20aca76f2cf7ad57bb8f2a3bb3b93"
+    },
+    {
+      "path": "app/arturo-mitologico-munrrak-v4/manifest-exportacion.json",
+      "bytes": 654,
+      "sha256": "21f949c7f0e3b48d5236492675b78b080bd60d8707f82b4fd0d753cb6584570a"
+    },
+    {
+      "path": "app/arturo-mitologico-munrrak-v4/prompt-pintura-mitologica.txt",
+      "bytes": 2905,
+      "sha256": "cdcf3ddc17733f37be7692a7a15dbcba76b3579f5dfec5928e491c634ea2b0a2"
+    },
+    {
+      "path": "app/arturo-mitologico-munrrak-v4/rey-arturo-mitologico-munrrak-v4-4k-reescalado.png",
+      "bytes": 27222048,
+      "sha256": "7412ae3d46e2e74984e6ae83498905ef38ae3512d28629f31b20b75e3b0d8857"
+    },
+    {
+      "path": "app/arturo-mitologico-munrrak-v4/rey-arturo-mitologico-munrrak-v4-original.png",
+      "bytes": 3626091,
+      "sha256": "239de6e1efeb7a33c28e7c64be32e449f8002252bc28a739bddcf482b40a0d11"
+    },
+    {
+      "path": "app/arturo-realista-munrrak-v3/dimensiones-verificadas.json",
+      "bytes": 687,
+      "sha256": "80863516335d5d732006987d7d5f8f1cc3332484e39653ad2d9aaebc9c7b6630"
+    },
+    {
+      "path": "app/arturo-realista-munrrak-v3/manifest-exportacion.json",
+      "bytes": 634,
+      "sha256": "b8ea8c72a99d443bf661482723cc6fe55490c94797b937d6bb4b553a5684cc5f"
+    },
+    {
+      "path": "app/arturo-realista-munrrak-v3/prompt-edicion.txt",
+      "bytes": 2150,
+      "sha256": "5787780bcb69ae167b0856ff0902fc34bc050fe90c4476a6f139ee140861b25e"
+    },
+    {
+      "path": "app/arturo-realista-munrrak-v3/rey-arturo-realista-munrrak-v3-4k-reescalado.png",
+      "bytes": 25772881,
+      "sha256": "7deb140339e27e98167c8fc0a5bc97f4b14b9666910be8362c70192889504915"
+    },
+    {
+      "path": "app/arturo-realista-munrrak-v3/rey-arturo-realista-munrrak-v3-original.png",
+      "bytes": 3322062,
+      "sha256": "28195db14e72fce761656641cdc3c3f0abc403411218b8f3ade31c10f25f313e"
+    },
+    {
+      "path": "app/caballeros-zombie-actualizados-v2/dimensiones-verificadas.json",
+      "bytes": 1404,
+      "sha256": "b365aaefdc5f5dc3df34059215c776270ca71e67297ff74061c24cee5e6981ee"
+    },
+    {
+      "path": "app/caballeros-zombie-actualizados-v2/manifest-exportacion.json",
+      "bytes": 1240,
+      "sha256": "5de9adf5ab570ef338a4da02fa2da7de324ffefebf132352c2fbc14eed7b9186"
+    },
+    {
+      "path": "app/caballeros-zombie-actualizados-v2/prompts.json",
+      "bytes": 6550,
+      "sha256": "189c3018a069781e0b14cd39310af14077e68e7d99c9f77420ec2423f83bd905"
+    },
+    {
+      "path": "app/caballeros-zombie-actualizados-v2/rey-arturo-zombie-anatomia-v2-4k-reescalado.png",
+      "bytes": 24413088,
+      "sha256": "b184b2c52c1de3d950af82c8dd8e1d11cb9596bdb13486995dcc450d92e779b8"
+    },
+    {
+      "path": "app/caballeros-zombie-actualizados-v2/rey-arturo-zombie-anatomia-v2-original.png",
+      "bytes": 3198443,
+      "sha256": "e99f2ffd0f2845b970f94a1101484b0e0db55a6786d0cf03dc24a235815e9047"
+    },
+    {
+      "path": "app/caballeros-zombie-actualizados-v2/sir-galehodin-zombie-v1-4k-reescalado.png",
+      "bytes": 25595027,
+      "sha256": "aad1a4a3926306f4f85b071c206319375df3e874f544b759c39df53477237898"
+    },
+    {
+      "path": "app/caballeros-zombie-actualizados-v2/sir-galehodin-zombie-v1-original.png",
+      "bytes": 3472534,
+      "sha256": "8f989ee6160a87966636a0048aab89ffd672681ca02d3c23cd04354713f6bc3a"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/descargar-fuentes.py",
+      "bytes": 1948,
+      "sha256": "d09b1a450563c5f6b1c22b78d01832fb988ead3f5836c185df387c2fc30a13aa"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/estado/melisende.json",
+      "bytes": 358,
+      "sha256": "c52c06cedd574b937e03c8a25204aa440b1fca030eddeb471818d055269d913c"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fichas-aliados.json",
+      "bytes": 28464,
+      "sha256": "4675238433cae1d649beccdf64b73a14085f730056434d4fa43e99df75589b9d"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/bec-de-corbin.html",
+      "bytes": 157668,
+      "sha256": "87ea26c1191419fa3f0f4e74d02d3f7f9b6282343bc324e35e660d27638508af"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/bec-de-corbin.txt",
+      "bytes": 21131,
+      "sha256": "6b5e5595839a757734ddeb7b7d30dc4ea0122d3b632d3373e518bf37a2c3d5d7"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/bola-de-fuego.html",
+      "bytes": 157970,
+      "sha256": "136a0ae768d9ca626de7f4e26d4dd8ae19af1f3b4cb0316e3149d31162a5ebc3"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/bola-de-fuego.txt",
+      "bytes": 21217,
+      "sha256": "9208fccd71b26aad63b8554fc5ec9b01f9f72e4d3453cffa2ebd4bd517925fc1"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/caballeros.html",
+      "bytes": 159479,
+      "sha256": "01fa89562cc72d9f8579dfeb1b30fbe9e33c2dead6943183d29da85a55b06f0f"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/caballeros.txt",
+      "bytes": 21387,
+      "sha256": "1cca7672ad197f7727daf1cb247aa451b973b1f5263058875ddc339389928e3d"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/carnwennan.html",
+      "bytes": 155599,
+      "sha256": "e011a0eb1d74d5d33dbfe30d0bfada8690d783bf84b44ceeef1579e54a6c706b"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/carnwennan.txt",
+      "bytes": 21052,
+      "sha256": "03a96eac8f0379ff48c69501e9338e9b712c94a90537f0e978a0a47299c9415e"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/codex-arturicus.html",
+      "bytes": 156089,
+      "sha256": "e428b8e70f8189bb6078bfc033fb6eb1654359c4aa874c8213db3c7a8a3727e3"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/codex-arturicus.txt",
+      "bytes": 21241,
+      "sha256": "2a8a22147bc841579017777abfd49eeb4077789bd1082e3f857efb59bb309a6a"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/corona-de-arturo.html",
+      "bytes": 152332,
+      "sha256": "b7c374cb32464620216fcce4bab17bf1334ec24303efccc33183346865945053"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/corona-de-arturo.txt",
+      "bytes": 21177,
+      "sha256": "35219165b899ffdcf8096745760aa0744cc3b0ac1517cd77f42c446bfa31236f"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/cruz-templaria.html",
+      "bytes": 156446,
+      "sha256": "5767318381e73337f6700eeb2aa84e109256a7423e49e14217bfec1e89c86355"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/cruz-templaria.txt",
+      "bytes": 21244,
+      "sha256": "b76ee1041d97de20e0bf1d741839080eede26cfcbf6235c2ac1fb68a07141a97"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/cuna-de-dragones.html",
+      "bytes": 156678,
+      "sha256": "754b7f4b930583e347aaf90eb71a8872a819fa6ad314a6f76b3a008851fe7f51"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/cuna-de-dragones.txt",
+      "bytes": 21344,
+      "sha256": "080e7eef91d944d1c7595be8299e4fba24c3f0a5b5a11993bed3408766568d3b"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/desafiar-a-arturo.html",
+      "bytes": 156382,
+      "sha256": "a687adc5d8fd183d101b59a4d61a6cfa737138625b1917f5dc66d1fb07d01f54"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/desafiar-a-arturo.txt",
+      "bytes": 21271,
+      "sha256": "3628e9818de4b3fa94c9afbd928a565309c99c1ed8e99e704bc0cc534e5cbf76"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/diadema-feerica.html",
+      "bytes": 153858,
+      "sha256": "30af93c879dc76078fd6bf548b2301c7bd7067317253657983e006290fbe9891"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/diadema-feerica.txt",
+      "bytes": 21085,
+      "sha256": "dc2507560b3bf58262fb733bc61c5039ad91fbff57f721be462ff22571737f58"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/escudo-tryamour.html",
+      "bytes": 152143,
+      "sha256": "8cfc634033e110f53986507f63c61e7a58cb45f3ed9519500195128afcf6b8bc"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/escudo-tryamour.txt",
+      "bytes": 21150,
+      "sha256": "9faa059184076af05bcf8ef481254c85c0a96d4ce1822a45997536570a02ee96"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/espada-larga.html",
+      "bytes": 155911,
+      "sha256": "c354d46871b0828dcb8aba42d9ce1acc28a126d2073b3842f21dc89573262aa6"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/espada-larga.txt",
+      "bytes": 21111,
+      "sha256": "34fdef2c96b64fdea180daa5eda91e1a38308b89acf99976f44e32c690397a86"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/estrella-de-belen.html",
+      "bytes": 158632,
+      "sha256": "ea8a856a9a595b893bf196862bcce7ab394e3f55866e4af3cc27a5cb4ec6bcfc"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/estrella-de-belen.txt",
+      "bytes": 21401,
+      "sha256": "55421454dcfe8fa26a5141ffac633477d7404c88d16371d41a4d121179ba95e6"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/fe-sin-limites.html",
+      "bytes": 157169,
+      "sha256": "c31e1e919acfb831117963563d87d9498ce130a621215d04a09dc953c5db06ac"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/fe-sin-limites.txt",
+      "bytes": 21124,
+      "sha256": "f5b96e2b97c91b9d3c91ad2c57324e5a71ceb336ab32da116368f02cd673611f"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/herrero.html",
+      "bytes": 154333,
+      "sha256": "05d00dbf3d218cefd64041cef081c63d300e19133ed7a621cd2847842727aba9"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/herrero.txt",
+      "bytes": 21187,
+      "sha256": "c8964482b03197b7a315887db163077d1ec73b4fa6ca885323ee212819d74dfc"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/lady-rachel.html",
+      "bytes": 158562,
+      "sha256": "ee618cd1e44093dabd4077ceb12a2d555a8080ae3cbc4ebe26cf66237e9f5fef"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/lady-rachel.txt",
+      "bytes": 21382,
+      "sha256": "ccf401f042b5608e4c00abf287d7b1be69c0f2a3018ea9b3e8cd3d873bacff61"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/martillo-de-galehaut.html",
+      "bytes": 158506,
+      "sha256": "19a6b5454197dc9b8a249ab5a464864af47b3bd5b1f9e74d7754eb418befb7bc"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/martillo-de-galehaut.txt",
+      "bytes": 21362,
+      "sha256": "42ac3ec2aecbe68dba3f0d90d1388309a96e9f1a64c6e3120074357ded9efedc"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/melchor.html",
+      "bytes": 157475,
+      "sha256": "7d8e32bcf926b5152e196a9f7ced3be0108c24b20f4bfb91ac411eff4d189c05"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/melchor.txt",
+      "bytes": 21178,
+      "sha256": "1a33333962fd6701c469eaaa037a1e721cc66daca76ad8af49e2a9982205722a"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/melisende.html",
+      "bytes": 158433,
+      "sha256": "106a8e15d072376fb0ad90fd268b94272b4dc829ffa4f93138fea2b7e6a787b8"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/melisende.txt",
+      "bytes": 21446,
+      "sha256": "ec359b01f8f24f840429629e985f5e98569ac89151e1d8921baac0d7cc384568"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/mercaderes.html",
+      "bytes": 156094,
+      "sha256": "67b99ac98fe46d4859f6c59a5e6d32f938e832fc3223a21d71ad81074ff38d25"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/mercaderes.txt",
+      "bytes": 21150,
+      "sha256": "cb0f8e056c95d56ed709eccd986824df37ca970d12e57de95b9d2e46ae1705a9"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/oro-inicial.html",
+      "bytes": 157239,
+      "sha256": "eb45d0bde5665f3163af7d37d782a8375ce768a2da0c673e2952a58dcfebfd57"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/oro-inicial.txt",
+      "bytes": 21640,
+      "sha256": "1254011db9a036a4ed9f25cda54ea8e1b8b2b0b5dc008a8e5796b5c5114978b1"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/rey-arturo-pendragon.html",
+      "bytes": 156362,
+      "sha256": "61aa0124bd1034970e5e8127adfc47690b31504db1e3c3fe3562be65813b63fc"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/rey-arturo-pendragon.txt",
+      "bytes": 21359,
+      "sha256": "2678d59d586c85c416294960be4db54dc6406b6170b49715b641a4d6088b0102"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-bleoberis.html",
+      "bytes": 158173,
+      "sha256": "85ac7c6c8799d694eb1141b19c5d0c8b01b96920dbf53c188bb7a2f9766099e2"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-bleoberis.txt",
+      "bytes": 21261,
+      "sha256": "3801cb0d1f9e9030c454f0ff6bb8fe75840d59a1fd7d925057a59ee2ca016b73"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-gaheris.html",
+      "bytes": 158067,
+      "sha256": "1c6a2e026b66b18022edd93612f66f3b1611f4bbe97f2fba370aed5c379a0ba3"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-gaheris.txt",
+      "bytes": 21217,
+      "sha256": "40c0555b4ac3591bd0a3ae29e30d6ef40bc01ee3776f06bdfcb18b9e2356a17e"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-galehodin.html",
+      "bytes": 158190,
+      "sha256": "b2c36166a732b5bcd1904057a9f7bf7c179e03379ee178f58ed104727c9e4300"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-galehodin.txt",
+      "bytes": 21265,
+      "sha256": "7926b258f436e88fd7f2736679b92728504259cb28336137cd7708312e47a2f4"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-lamorak.html",
+      "bytes": 154621,
+      "sha256": "be85a250e6673fc9d12c6f975b1b977ebeaae568659956fbe6728041a02ef91f"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-lamorak.txt",
+      "bytes": 21410,
+      "sha256": "a12771197ab13f0071022268e1abfba4476e8255e731b03291c7a54377c5453f"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-owen.html",
+      "bytes": 158326,
+      "sha256": "82796e03a04ba908edbe2b64e81d6a19d4c160a1394f9aa135f2e0c3bcf11a19"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-owen.txt",
+      "bytes": 21316,
+      "sha256": "52cc0636827c37eaf8775e4b3caab9c3fa18ac882310d94fb208470d7934f78a"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-persival.html",
+      "bytes": 158113,
+      "sha256": "6d184acb4de089c04e992ba9ec865fe75e2db42a82e6fc9f16717de59bf1c908"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-persival.txt",
+      "bytes": 21252,
+      "sha256": "b5f969af1af9ef47ca1a781dedd7b336d96c3831875a12122adbffda4b61db09"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-tor.html",
+      "bytes": 158187,
+      "sha256": "5b1983b244e58b48ca9b890e331ffaa58d2237d518600d29a86419cb7377a215"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sir-tor.txt",
+      "bytes": 21201,
+      "sha256": "2f241f893b82b6e904da239f1c5ea1c2ab00fa4aad01d903ff58b79ad8cea92c"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/sitemap.xml",
+      "bytes": 1625988,
+      "sha256": "4288d309e581f7d31ce4485b639cc9632049845f53ddf40317dd26b1e2257cab"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/toque-de-persival.html",
+      "bytes": 157651,
+      "sha256": "0ea1cdcb082788f7d192dfce5f4ec3b741b8309bbcf6ea27ea4165f30bb762c9"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/toque-de-persival.txt",
+      "bytes": 21170,
+      "sha256": "529d3c4af09099cc931c8a84616cf0ed349bf9d10c3b52a437495b80a00221b1"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/yvain-del-leon.html",
+      "bytes": 157324,
+      "sha256": "0b11e478a1ded45dfa6a97326a5e017d1ce016cdb5f940f76c19766980bea8e1"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes/yvain-del-leon.txt",
+      "bytes": 21102,
+      "sha256": "0a22af8613d42fe7c8def02d8b7d900a368a001b59c5861fa20075d5c7f9602e"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/fuentes-descargadas.json",
+      "bytes": 18924,
+      "sha256": "da9f6bd63fec3eefa08a65fcbfcfa44b2ae29ecb50caeda4d907e5d5ac9a1f9f"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/lista-base.json",
+      "bytes": 5817,
+      "sha256": "cd5acba3a73f4ab2a33c799a9b01456f08061e52e070fee8c85de040d02f818a"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/originales/05-melisende.png",
+      "bytes": 3314297,
+      "sha256": "7a16c114b37d73b9bc1d2082e51ceeadac1f15b67a8ab41331e66b46884bcca4"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/bec-de-corbin.jpg",
+      "bytes": 88936,
+      "sha256": "3c0466efe0bad0121fbcb16b18cf34a3e620ad3a4f2cf9e6e8a382d12675a086"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/bola-de-fuego.jpg",
+      "bytes": 85110,
+      "sha256": "39c461ad595ee97e5741eb6ef176de16d769809faaa05fcc48027d6d3b4bdcab"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/caballeros.jpg",
+      "bytes": 81334,
+      "sha256": "5f4a0fe7a5cc208d2adcf91120cd5d599778faeac82fcd0441d500d543088926"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/carnwennan.jpg",
+      "bytes": 71342,
+      "sha256": "9e2cb5da2bfa4c3fd9e9cf8b893a6c317a60540b17103fc301ae43576471605a"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/codex-arturicus.jpg",
+      "bytes": 116270,
+      "sha256": "6814bc8228e1543efdc40a7f97571979438de9a11ff290fde13d2659e0f4f0f9"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/corona-de-arturo.jpg",
+      "bytes": 83028,
+      "sha256": "1eb0fc3080cb4028a34fb7f0fc21704de97c5bf5ecadf9eb49b61e5248789a62"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/cruz-templaria.jpg",
+      "bytes": 109738,
+      "sha256": "5431585948a7f1e273a84648eb59e36bc31d1bdebda869cc4d52e1e49e709223"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/cuna-de-dragones.jpg",
+      "bytes": 97708,
+      "sha256": "a73ce6412b911c5b0cdcb52c9e9bb7913165b35a9b02f1d24788b335e2fc08d8"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/desafiar-a-arturo.jpg",
+      "bytes": 114330,
+      "sha256": "e7af9661a1ca24cf3fdd482b835340d3a9f37ae16ea7565e09405b14c1af17c5"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/diadema-feerica.jpg",
+      "bytes": 113490,
+      "sha256": "cbb6f94eae2f175e426221d90c41ed083169dfd2ca324f85b47ea5bb5caf7854"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/escudo-tryamour.jpg",
+      "bytes": 115376,
+      "sha256": "2a753f9da7c4750d391c1e81686dffca07e7bba771576b3e87dd05dd36071efd"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/espada-larga.jpg",
+      "bytes": 74208,
+      "sha256": "bbf24956ab7a15aac384d95fcbca4e577486b46e1d05dab7e73b720fc643c8af"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/estrella-de-belen.jpg",
+      "bytes": 104336,
+      "sha256": "045662a197d5ef8f57519351fe4900268d7d2581fc0b40a89098760fb217fa88"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/fe-sin-limites.jpg",
+      "bytes": 72046,
+      "sha256": "104fec8944423ca151d0298f12ec8ae613af6c87655fb07b8acdbe2d6048a9ce"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/herrero.jpg",
+      "bytes": 100384,
+      "sha256": "5d1ddbd9767820196b8673a90855592f7889945b9648b9b13a5481c814bc63c1"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/lady-rachel.jpg",
+      "bytes": 89776,
+      "sha256": "1e0f339346811ef405a64ee3444ac4acf2ab3b4b896accb699568346850b41ae"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/martillo-de-galehaut.jpg",
+      "bytes": 93566,
+      "sha256": "66200e9c87312e54649da2ab759c4a092a4ec3da20267fbced923046577d931d"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/melchor.jpg",
+      "bytes": 115844,
+      "sha256": "0ed4a166efe33b129bab055da7f16aa3862ae15976ecc764eff1fdc3d96cf23e"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/melisende.jpg",
+      "bytes": 91692,
+      "sha256": "5d0b9fca2dd8784ef5b03b4b1368d51378dc9d562c54735d23a46abb891ddf19"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/mercaderes.jpg",
+      "bytes": 106664,
+      "sha256": "f852dcc061f15439ac454a4d5691e768a49430c7c859a0269de7786e3188886c"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/oro-inicial.jpg",
+      "bytes": 88252,
+      "sha256": "ee99cf33d39a21e97fd30bdc48b38a8d12cec3e29d8d7527d1345499b5b0f17a"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/rey-arturo-pendragon.jpg",
+      "bytes": 87036,
+      "sha256": "79f358eafc9b4faf1aaebf5df59265765471fa8427df0d27739788d0442f8813"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/sir-bleoberis.jpg",
+      "bytes": 107740,
+      "sha256": "bb8adc63fac4d44c1271c27244e9691528fdc206df922cfdd96154a76524ea89"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/sir-gaheris.jpg",
+      "bytes": 75136,
+      "sha256": "e45ef44998ad7277fd078939bf2687ffb284712cfbb8d57f3fd70e7946c2da6b"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/sir-galehodin.jpg",
+      "bytes": 113428,
+      "sha256": "59e0b5855d46113376cc8f74a1d5deb16c82a601a135088be8427f38f25c7551"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/sir-lamorak.jpg",
+      "bytes": 119942,
+      "sha256": "d1b526338188fec8be79d079530bc964874e6de6b4560cc5d62e4527fcc33290"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/sir-owen.jpg",
+      "bytes": 87048,
+      "sha256": "ab0beca736f0d961dac61f72fa698187985f657d784196bfe5e9514eb193f74f"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/sir-persival.jpg",
+      "bytes": 132960,
+      "sha256": "dca2c048f7bcb4b0d84c39beffca91ad93f9544d9ffe951e02ea05177822a0d1"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/sir-tor.jpg",
+      "bytes": 127314,
+      "sha256": "37dc05f0c9d96b43bce923f1b6d713c3a2be4671070690d35930cdba10c8e3d9"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/toque-de-persival.jpg",
+      "bytes": 86578,
+      "sha256": "ff597d380398ef9cb686e52385e1f918300f56fd3e3e8d7592bdd94571f6992e"
+    },
+    {
+      "path": "app/mazo-caballero-completo-v1/referencias/yvain-del-leon.jpg",
+      "bytes": 114368,
+      "sha256": "9781a1bc1bd68fd6e352524673a3f15a1bdd15a26402ff49194877f8dbf56cbd"
+    },
+    {
+      "path": "app/prompt-comparacion-arturo-v1.txt",
+      "bytes": 2704,
+      "sha256": "66134a7b91cd6dd7e61b6b1f40503d2c1b3d472f0ef5bd0bf282db612033c7df"
+    },
+    {
+      "path": "app/rey-arturo-tres-rutas-concepto-v1.png",
+      "bytes": 3207228,
+      "sha256": "56a767c92580e3943acaa8d130a502297c1861fab19848beff97e13508eb22e8"
+    },
+    {
+      "path": "app/rey-arturo-zombie-borde-blanco-v2/dimensiones-verificadas.json",
+      "bytes": 722,
+      "sha256": "fbee777908abefc4f5d1f34be92aafaae65e3cc99b2230680d899c1d6f35f437"
+    },
+    {
+      "path": "app/rey-arturo-zombie-borde-blanco-v2/manifest-exportacion.json",
+      "bytes": 669,
+      "sha256": "656eb8ff48d4cf3aeaccf8f5b54400c6f5e7698c151e5ef0a0df0d7d879ba031"
+    },
+    {
+      "path": "app/rey-arturo-zombie-borde-blanco-v2/prompt-borde-blanco.txt",
+      "bytes": 2689,
+      "sha256": "5618d83a6c9d38636a66164bb5b3f6460dbc2bd787fdc4109afea0643642cc19"
+    },
+    {
+      "path": "app/rey-arturo-zombie-borde-blanco-v2/rey-arturo-zombie-borde-blanco-v2-4k-reescalado.png",
+      "bytes": 24213731,
+      "sha256": "e7a77b4ada65957de571cb053038621de0455b1b34ddbd776bdf387fa01e0aae"
+    },
+    {
+      "path": "app/rey-arturo-zombie-borde-blanco-v2/rey-arturo-zombie-borde-blanco-v2-original.png",
+      "bytes": 3278352,
+      "sha256": "3781b2e15807482c95405556959d6a67b655367f594652dfdec8770bca5e65af"
+    },
+    {
+      "path": "app/rey-arturo-zombie-primer-plano-v4/dimensiones-verificadas.json",
+      "bytes": 720,
+      "sha256": "9fb9f627b759991cbbd184f0ade790f6e96976756a33457c7f3b44f256864071"
+    },
+    {
+      "path": "app/rey-arturo-zombie-primer-plano-v4/manifest-exportacion.json",
+      "bytes": 667,
+      "sha256": "3efbd1af45467c43f0c4cfa9771189be2e7ee62f74fbabd263557d3801b85125"
+    },
+    {
+      "path": "app/rey-arturo-zombie-primer-plano-v4/prompt-primer-plano.txt",
+      "bytes": 2871,
+      "sha256": "ddb8b1fd883e03556437d0f469ac8f299e7a03734db0586a31c0849d7044b76b"
+    },
+    {
+      "path": "app/rey-arturo-zombie-primer-plano-v4/rey-arturo-zombie-primer-plano-v4-4k-reescalado.png",
+      "bytes": 25570892,
+      "sha256": "38edb5e312e6174c160b4539070fcee89fdbcadea7258ffede39d136f7323153"
+    },
+    {
+      "path": "app/rey-arturo-zombie-primer-plano-v4/rey-arturo-zombie-primer-plano-v4-original.png",
+      "bytes": 3443581,
+      "sha256": "643abde38b1351d976df75083ebbd32f09bb20f694006c7145c75b2f01d20479"
+    },
+    {
+      "path": "app/rey-arturo-zombie-prueba-v1/dimensiones-verificadas.json",
+      "bytes": 697,
+      "sha256": "77eb8095fd336f7055c14331fc95ea010b73a99260c279f5adc2ee598646bf42"
+    },
+    {
+      "path": "app/rey-arturo-zombie-prueba-v1/manifest-exportacion.json",
+      "bytes": 644,
+      "sha256": "0c3cecf90dbacd4cc552687b5dc65e772ea759c79b93bd6c6168e9c3881c6439"
+    },
+    {
+      "path": "app/rey-arturo-zombie-prueba-v1/prompt-zombie.txt",
+      "bytes": 3634,
+      "sha256": "48f186db8bdc19f39f36ca2db112465a3128c5ffbfb32828e78c5965c7069e59"
+    },
+    {
+      "path": "app/rey-arturo-zombie-prueba-v1/rey-arturo-zombie-prueba-v1-4k-reescalado.png",
+      "bytes": 26095649,
+      "sha256": "952329838172884c1d0e14c3b9e4645f314886be208e8a194077a93bc54532fb"
+    },
+    {
+      "path": "app/rey-arturo-zombie-prueba-v1/rey-arturo-zombie-prueba-v1-original.png",
+      "bytes": 3580044,
+      "sha256": "e5ffc4940bee665a29a98b6e94b8a717bf09cf4644140b9f80a6cc91a6cd6569"
+    },
+    {
+      "path": "app/rey-arturo-zombie-rodilla-v3/dimensiones-verificadas.json",
+      "bytes": 705,
+      "sha256": "ed3551915f522b6ded69bc24430503d23232b741755b671e3ccf56939bdf2f8e"
+    },
+    {
+      "path": "app/rey-arturo-zombie-rodilla-v3/manifest-exportacion.json",
+      "bytes": 652,
+      "sha256": "c61ad567de75ec0b518dc46a5206ea7bf2043a6d559f74c2b77004ba0b4c3cdd"
+    },
+    {
+      "path": "app/rey-arturo-zombie-rodilla-v3/prompt-rodilla.txt",
+      "bytes": 3785,
+      "sha256": "5166082689fcaa057b1fefd2c3d5fc2487138e6f4c815ecfa3a8cedbb97253a8"
+    },
+    {
+      "path": "app/rey-arturo-zombie-rodilla-v3/rey-arturo-zombie-rodilla-v3-4k-reescalado.png",
+      "bytes": 24517995,
+      "sha256": "91d54f36b32fde1fc14ecc66ac5af725f80f6a931d0f97e856a65dcdfe8bc53c"
+    },
+    {
+      "path": "app/rey-arturo-zombie-rodilla-v3/rey-arturo-zombie-rodilla-v3-original.png",
+      "bytes": 3202297,
+      "sha256": "aa7cffa414f922665d1bbb1e59484f78f246959e79ed00bb5470c05874ee49a8"
+    },
+    {
+      "path": "app/sir-galehodin-mitologico-v1/dimensiones-verificadas.json",
+      "bytes": 686,
+      "sha256": "84fedfb6dc03dce2a37ca58875844453aa3ab0aab7ae8eadc5fb2e93192468d6"
+    },
+    {
+      "path": "app/sir-galehodin-mitologico-v1/ficha-y-prompt.json",
+      "bytes": 4461,
+      "sha256": "02879932aa85e4825322924889ad4dc20b652ee0a804c97ba13384981220f178"
+    },
+    {
+      "path": "app/sir-galehodin-mitologico-v1/manifest-exportacion.json",
+      "bytes": 633,
+      "sha256": "f39d39ce1d56c1428d87d774352cff9d6c2549c85fbb2abf2c80c58b3df1dcc7"
+    },
+    {
+      "path": "app/sir-galehodin-mitologico-v1/referencia-sir-galehodin.jpg",
+      "bytes": 113428,
+      "sha256": "59e0b5855d46113376cc8f74a1d5deb16c82a601a135088be8427f38f25c7551"
+    },
+    {
+      "path": "app/sir-galehodin-mitologico-v1/sir-galehodin-mitologico-v1-4k-reescalado.png",
+      "bytes": 26937337,
+      "sha256": "709fc2860bb0fc966c938552330fee9adcee6c1703675c3b3b57148e35c56445"
+    },
+    {
+      "path": "app/sir-galehodin-mitologico-v1/sir-galehodin-mitologico-v1-original.png",
+      "bytes": 3477219,
+      "sha256": "551f2888f3d3f54144f2f95cd528e5d0464685bc5a8925392550646285703b07"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/01-fantasia-hiperrealista.png",
+      "bytes": 26295832,
+      "sha256": "1b02cb079056352c1098f119ece66671e1dd274777b1a4e27abf29546170c211"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/02-fantasia-oscura.png",
+      "bytes": 24484257,
+      "sha256": "59898f9abb68373df63d475cda106f40f5ced240cc435af1d61e3bd37ca71e77"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/03-epica-cinematografica.png",
+      "bytes": 26730199,
+      "sha256": "ac8583ba63a3aa4d1f410aa9bbc9b6fe34398894adc1ad05a34a0501b2989e56"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/04-pintura-mitologica.png",
+      "bytes": 26946193,
+      "sha256": "5b6529dfaebfaaa679119a5b4befd7101bef8f7fb6daeb4ebee4d95179c11647"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/05-full-art-cristal.png",
+      "bytes": 26855438,
+      "sha256": "7fe540561cef8265c7362ea593b96f1615a93cc6268a86efbb2fb0039ce31f80"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/06-caricatura-premium.png",
+      "bytes": 26504409,
+      "sha256": "c8a38bfc2ad7688bc755460673683e924a6e1c403250c2d1720a6a5b07885b0b"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/07-comic-novela-grafica.png",
+      "bytes": 27993332,
+      "sha256": "0eccc25950fa3da64325a6a36f7b61b4e7eb85377fa7f04f50373435aee55e5b"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/08-cel-shading.png",
+      "bytes": 23828996,
+      "sha256": "41feb2d6fdd1df19f4090db94c8cdb3d91a1928c0e390b82be17ea6970309a11"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/09-anime-premium.png",
+      "bytes": 25918118,
+      "sha256": "58c00dbbf7db92acef67fded040d5ff7fe8e44a808fcb9eb429e8c659c3517c8"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/4k/10-zombi-hiperrealista.png",
+      "bytes": 24734182,
+      "sha256": "489601ec87da9e4459405dcf360380c6d62541e908e895f5d000617d17a39295"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/dimensiones-verificadas.json",
+      "bytes": 6271,
+      "sha256": "1f60ab02f3eb005f42e423e66e476a0c9d5bd8ad372177614b6bd1591c639556"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/01-fantasia-hiperrealista.json",
+      "bytes": 357,
+      "sha256": "952823d894bbf2d3a2ef1695b9a5113edca6bf6801d83f362250615e0c184654"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/02-fantasia-oscura.json",
+      "bytes": 343,
+      "sha256": "82eeadd9a32c62a0dab970f48f0aa3226fdc90b17f1e63bb458b8ee2323102a9"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/03-epica-cinematografica.json",
+      "bytes": 355,
+      "sha256": "47f9ace69ba27a8ccb51bded8a982c8478988ca6f671a46a37be579320704591"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/04-pintura-mitologica.json",
+      "bytes": 349,
+      "sha256": "32ad6fa2d18f2fece90309564087beed89485181b672e9aab89c7db62008963c"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/05-full-art-cristal.json",
+      "bytes": 345,
+      "sha256": "977bbd24d2f291a0522a581198e7abc8968779905701d57f696adca1b97c6794"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/06-caricatura-premium.json",
+      "bytes": 349,
+      "sha256": "708e6af5bc18b7bd8b1fe1b8c3d126feb096bda84d948d4182048cfa68ab713f"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/07-comic-novela-grafica.json",
+      "bytes": 353,
+      "sha256": "203a2d47aee14db5dfb4db29288f5eba9898a837f04baf359f7c9178e4708152"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/08-cel-shading.json",
+      "bytes": 335,
+      "sha256": "277fee69965515c831692221f39b07501dd5c350c9b32cc92fd11111a229d9a0"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/09-anime-premium.json",
+      "bytes": 339,
+      "sha256": "6a249cded346fc5ba4ed413d22316406ce9d1dc4c38e2e2dd8026e42efe53bb2"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/estado/10-zombi-hiperrealista.json",
+      "bytes": 351,
+      "sha256": "7ad61b24791f9a1e4af8ea7dc929ecdbdbee1be4ba8632113da19d9c203ad31e"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/finalizar-variantes.py",
+      "bytes": 6885,
+      "sha256": "f2ca283d6e093bc0cf3e252b2255780d5279acce83a321d42ddd66e3ec7cf4c3"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/Galeria-Oberon-10-Variantes.html",
+      "bytes": 9267,
+      "sha256": "338b319832a2fffb904c1585659aed4e7d5f3020248f73513be7d965dbf6207a"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/LEEME.txt",
+      "bytes": 644,
+      "sha256": "d50ebf31a16c4281871c35dd67c5a830621e82e838ace4937f708f05d432784c"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/manifest-exportacion.json",
+      "bytes": 41848,
+      "sha256": "b666fa4311e25c2013572ae36471b476f7346f5c696d6929740914448543936e"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/01-fantasia-hiperrealista.png",
+      "bytes": 3332625,
+      "sha256": "513b9bd407fb6d7583354c772d4b5a2261ce753fbeb6f18814caea8e2068edd5"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/02-fantasia-oscura.png",
+      "bytes": 3091376,
+      "sha256": "44612b0aca318855e3f56fd2d5b55a10c7d4000b20900f295b48e7e7c2502363"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/03-epica-cinematografica.png",
+      "bytes": 3442725,
+      "sha256": "fea68a657b8ec7358a025ffbab8558a1ee3e6d92713fe8197548096f593d09f9"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/04-pintura-mitologica.png",
+      "bytes": 3364713,
+      "sha256": "268c770fed60325dd2e74d593abd330a3144d775adc7ca94d4caac860cbde762"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/05-full-art-cristal.png",
+      "bytes": 3473601,
+      "sha256": "647ebbf2725a7f4757e5a3c455c96a06c6dfed51c18802ede44482cabe3f63f4"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/06-caricatura-premium.png",
+      "bytes": 3295640,
+      "sha256": "265044dce4a09b0e2154a0c968819331d1544e79727b969b161f18c06d83141c"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/07-comic-novela-grafica.png",
+      "bytes": 3933833,
+      "sha256": "bf5dee3cccf0b324e54538693931f7166ff29b73d1cdef298dc2d59c6aec3322"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/08-cel-shading.png",
+      "bytes": 2926863,
+      "sha256": "473cc97e4cc92abe8400aba31ce497dec05b5222cb84698e432ed73f884bd4c9"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/09-anime-premium.png",
+      "bytes": 3237385,
+      "sha256": "8c20177cdf493ef533eda59d04a8610f1bfe573d315fee971b17374e1d99fc3a"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/originales/10-zombi-hiperrealista.png",
+      "bytes": 3177950,
+      "sha256": "37ff0dd654ca4ccfc432b8a66d59586939f3790f8a33d494c362174b18ab2acf"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/prompts-y-referencia.json",
+      "bytes": 42090,
+      "sha256": "a5c5ef5e1d702cc5fa8a83cddd67cc3ec7480ac4554309d154974637310c151a"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/referencia-oberon-crpb26.jpg",
+      "bytes": 165934,
+      "sha256": "e93557a188a3483bc83b0496d6af0754cb8b7577efd85d2809d0a5fe82606c0b"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/variantes-verificadas.json",
+      "bytes": 43208,
+      "sha256": "c228341d033f8700a35c3e5915de11f2d25a241c4216409a8ee12290275b17eb"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-10-variantes-v1/verificacion-final.json",
+      "bytes": 321,
+      "sha256": "8b65d726d40512ca7639578aebbbb309bc061754eac87036da56265c547020ae"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v1/dimensiones-verificadas.json",
+      "bytes": 656,
+      "sha256": "5b99c10d37b87e8b1b2c0541fba6667985d938598c73f079d4335696b0714a22"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v1/manifest-exportacion.json",
+      "bytes": 458,
+      "sha256": "ef9d9306d621e21392595148600a3a18511c64af888a3b812c730df0814b7d70"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v1/oberon-dibujo-infantil-4k-reescalado.png",
+      "bytes": 28791763,
+      "sha256": "1f160e4d8f848441e4aa3c80f5cda46a00e1e5d3ef78c53e9707f13d63c99b30"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v1/oberon-dibujo-infantil-original.png",
+      "bytes": 3982970,
+      "sha256": "8d5414d6adb1c7ccc69f0cb2e0d06c71ebf8d45405af4013841d19062e8d2127"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v1/prompt-dibujo-infantil.txt",
+      "bytes": 3853,
+      "sha256": "80738394a4ab7c944d0af04bfa30091b302b30eff1f6a3ccd1368843ea08624b"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v2/dimensiones-verificadas.json",
+      "bytes": 669,
+      "sha256": "cf4f0e4848d7a3e1518832dc6a5ecc01687201bfdf6a48b8780279380a2d4f66"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v2/manifest-exportacion.json",
+      "bytes": 471,
+      "sha256": "8ac5e7a75a8d9c9863faf35a05285ab3da6dcc3b8b681d71f98e30a7a7e53315"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v2/oberon-dibujo-infantil-corregido-4k-reescalado.png",
+      "bytes": 28466595,
+      "sha256": "545b6c01f1dc598bb4986a448977f5bfed3bd3ab220f4205d1519419f2c1ad9b"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v2/oberon-dibujo-infantil-corregido-original.png",
+      "bytes": 3723534,
+      "sha256": "64c8e04656ccb10ab93453e2a2f6017945607c1edd357395d8dcc588739ef5e3"
+    },
+    {
+      "path": "variantes-27/faerie-oberon-dibujo-infantil-v2/prompt-correccion.txt",
+      "bytes": 2348,
+      "sha256": "8b49082ea9eccc172c705741c712f70c8797d48a381fc9200c2ae3fb8e4cb158"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-difuso-v4/dimensiones-verificadas.json",
+      "bytes": 764,
+      "sha256": "e85e6ec97ef32392250832d35e8e951bac8f60b8d700397f4c1b9d55209a2c36"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-difuso-v4/manifest-exportacion.json",
+      "bytes": 711,
+      "sha256": "65d7599049c980b98cd862aefdb4d26c51b512221bed6538d24ad9be4f2835a1"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-difuso-v4/prompt-muestra.txt",
+      "bytes": 2887,
+      "sha256": "25e8b007c3126778b506265cc60e0b536e324f5a5c3a30128990633c2c8c3615"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-difuso-v4/referencia-borde-difuso.png",
+      "bytes": 3378238,
+      "sha256": "ae436351a6522def86c57c235f2d3d664ca9bd45a790380734d1c1c1ce11addf"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-difuso-v4/sir-galehodin-borde-difuso-v4-4k-reescalado.png",
+      "bytes": 24158872,
+      "sha256": "0047eba2e8ff2af17924e4f820b1c7a0b18b53da0eb2007b0e8f0326a3667549"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-difuso-v4/sir-galehodin-borde-difuso-v4-original.png",
+      "bytes": 2919930,
+      "sha256": "26f2d90004e67d40f26d216ffef79883bc6fe79059ff36404c33de2594db468c"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-uniforme-v2/dimensiones-verificadas.json",
+      "bytes": 774,
+      "sha256": "d716e05d66e40a9799c84925be6d7f2c0693e9dfc9764ea3947ba7d812b94f1c"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-uniforme-v2/manifest-exportacion.json",
+      "bytes": 721,
+      "sha256": "6405d61873e79ebf6fc123da9a79abdce5e7188c9e2c2d51f3253034fd2663f9"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-uniforme-v2/prompt-muestra.txt",
+      "bytes": 4278,
+      "sha256": "78b0fb895c54e723cedcf7be8e69bea5df1aa826732f83c3a0a9567329d4cdd0"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-uniforme-v2/referencia-texto-lateral.png",
+      "bytes": 67878,
+      "sha256": "6212582cad471cb31528098f627a968e950a3ce1807cb593028eada5c33e2ca2"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-uniforme-v2/sir-galehodin-borde-uniforme-v2-4k-reescalado.png",
+      "bytes": 23822651,
+      "sha256": "c18aecd028feb328f86ea26b7d0b24462bdf3ae8dd7df641a60972c5fad8f18f"
+    },
+    {
+      "path": "variantes-27/muestra-sir-galehodin-borde-uniforme-v2/sir-galehodin-borde-uniforme-v2-original.png",
+      "bytes": 3028300,
+      "sha256": "c9a078b81e3598cccc5a30af005c1b3e45314beb186391ca1230a8f08afd052e"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/arte-nativo/01-hipatia-mitologica.png",
+      "bytes": 3390500,
+      "sha256": "d35ce20e13c294906baf57ccda27a51de958fbaf07118a6bad04562703b5739e"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/arte-nativo/02-hipatia-gotica.png",
+      "bytes": 3007144,
+      "sha256": "57479f02f01937960ad59cde38a8494e98d391e4529c6bf6dcae5bb396bba81d"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/cartas-2k/01-hipatia-mitologica.png",
+      "bytes": 10420634,
+      "sha256": "815ff221ac0bb4197082ce05386b358a56aa81c2947d0d2a9ee1dce2c4e0fc71"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/cartas-2k/02-hipatia-gotica.png",
+      "bytes": 9183732,
+      "sha256": "3a88a2d3895c06e270991a779b3169ad827f7f80439f45acef9d19480cd4a353"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/comparacion-hipatia.png",
+      "bytes": 2698320,
+      "sha256": "4f345a1c7f509083ba6e40cfb59336c996b88bdfe89894c6bf9a27685506c250"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/componer-carta.py",
+      "bytes": 9473,
+      "sha256": "7ae744760d854b32bacc3283cedad40f63d45f152c1540769bcc33e303b69b9d"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/datos/01-hipatia-mitologica.json",
+      "bytes": 1274,
+      "sha256": "13e1b8ccfcc54e14d823c959334d7cb0ab3b267e9845dc40a7a8e1e03311649e"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/datos/02-hipatia-gotica.json",
+      "bytes": 1254,
+      "sha256": "86f0f664c00f9df6168876eba2a1549a27864f020e2413fc7c18e77373100d30"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/editables/01-hipatia-mitologica.svg",
+      "bytes": 14114140,
+      "sha256": "d64c15f0bc96109c3b00c086f6bd14ce0b43a3bd697828fc028faf16a4741592"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/editables/02-hipatia-gotica.svg",
+      "bytes": 12363268,
+      "sha256": "efd7363dbee86e19747ad58bc383d12e3c78d4a1ca268765a0e4336fee946596"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/entregar-muestras.py",
+      "bytes": 3285,
+      "sha256": "37b0cf124541e8b618a00e537ba1685e68109bbedd3ff02c1bbd023e7614f364"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/LEEME.txt",
+      "bytes": 893,
+      "sha256": "c5a8751919a48776bbec2fad82e8fa843e331b58272a702ff75e09bd3db3704c"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/prompts/01-hipatia-mitologica.txt",
+      "bytes": 2225,
+      "sha256": "acde2f78675b4a345498feed3e3ef6ca33d9cadb9620989e8fed90f1c0bb7753"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/prompts/02-hipatia-gotica.txt",
+      "bytes": 2506,
+      "sha256": "62a77ed8de9ba5931b71154aa0868ed9f8a3902e17d768f322315bb2c5240432"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/prompts/03-hipatia-acuarela.txt",
+      "bytes": 1499,
+      "sha256": "6371ff5fb391192eb309ffcb871a66be94a1e3ddbb0fae5e3c86d88e3a54e7ce"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/prompts/04-hipatia-mosaico-egipcio.txt",
+      "bytes": 1585,
+      "sha256": "b4b69ec791d73263d39127b16bf00efd76fcd29b5ebb53dbb09e5492748ce39e"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/prompts/05-hipatia-celestial.txt",
+      "bytes": 1600,
+      "sha256": "38fc826f6944f3576936244094fe45b49b84f604d5da9fe74aec37e27f7374fa"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/prompts/06-hipatia-oscura.txt",
+      "bytes": 1641,
+      "sha256": "362c397bc8c438de8d72b7058c01ff177cfcee70e2affb27e42d235a7e2b8e69"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/referencias/hipatia-oficial.png",
+      "bytes": 1445868,
+      "sha256": "8f8108fe0b33cac508de975dba4a23165a109da6d5e7ea9606ea28b10df645c7"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/referencias/oberon-estilo-aprobado.png",
+      "bytes": 3390841,
+      "sha256": "eba64a4f690e00e3eb98a645795a0f22e12777f500435620e17607e810b5bf76"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/revision/01-hipatia-mitologica-render.json",
+      "bytes": 1050,
+      "sha256": "ae97dacaf90b61a990e4ff01b1cfe3cb79bc211f6878035be6db9272408180a6"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/revision/01-hipatia-mitologica-vista.png",
+      "bytes": 3259418,
+      "sha256": "819a79575c0a34b851ce0540dfe68a286935430cd8b6f6b06c3e2b5f3db19567"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/revision/02-hipatia-gotica-render.json",
+      "bytes": 1034,
+      "sha256": "8dc9958ce3b9ffd75bc07c4d0d9ddd1bf81d8a4b4226cf0682dbafb9285614bd"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/revision/02-hipatia-gotica-vista.png",
+      "bytes": 2946291,
+      "sha256": "5b5133feda8f146b5e833719aa0a1b45310098e14efaf49978442a19b59d4438"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/revision/fuerza-detalle.png",
+      "bytes": 286494,
+      "sha256": "09b5423b77c5324ce5c30d754951527a2dd9e859223ec5ae145984abe242dadc"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/revision/oro-detalle.png",
+      "bytes": 307017,
+      "sha256": "4ca42b81e38cea9d9129890d944a3a98b7402a1129f4cdc325b85aee3f42c9ca"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/sangrado-3mm/01-hipatia-mitologica-sangrado.png",
+      "bytes": 12267016,
+      "sha256": "4e115c64f7a95181c5368f03e07952c4b14dccd163c6e9bd7c5dbc9f47c91ad0"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/sangrado-3mm/02-hipatia-gotica-sangrado.png",
+      "bytes": 10677865,
+      "sha256": "e8236164bd44bd5968ada47278a8d6d990ec6695013d47f9afcd7bc504cd60a9"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/03-hipatia-acuarela-nativo.png",
+      "bytes": 3817096,
+      "sha256": "43c78f35e4e272ca79d04e634e8ea2874699388109d121418b475c8058f0fbcd"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/03-hipatia-acuarela.png",
+      "bytes": 11151560,
+      "sha256": "6428339380ceea9c793381ef678009708aaf7a6614a660ce6058d7f9fc321d19"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/04-hipatia-mosaico-egipcio-nativo.png",
+      "bytes": 4562053,
+      "sha256": "d61e3da384d70d208073755461acdc6c07954cbe517b892543d8d71fb158f290"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/04-hipatia-mosaico-egipcio.png",
+      "bytes": 13070418,
+      "sha256": "cd993877818aba6f6b10e20e8deaaa08775e5ab4b947ab9c0a4ccf6e97d8b7f3"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/05-hipatia-celestial-nativo.png",
+      "bytes": 3471691,
+      "sha256": "bc0318ffa8ec366e079d3145f7e703addaeafbf147d14e174df3004c92bb09c1"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/05-hipatia-celestial.png",
+      "bytes": 10209704,
+      "sha256": "eb9b6f383c590851b94db09bc75e0016d7227efd072501b984a0ac827cede849"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/06-hipatia-oscura-nativo.png",
+      "bytes": 2871981,
+      "sha256": "d2054aa6c353afea28fbd1f00f5b02d255f3c58dcde3cea5e94692ba0077ee77"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/06-hipatia-oscura.png",
+      "bytes": 8628484,
+      "sha256": "eb949875604abd448ae2b180acdb1bf811268d304671de59b89d6addae5c6ff4"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/exportar-variantes.py",
+      "bytes": 929,
+      "sha256": "adbb4c2b28a146d8dcc89e3a3886f877f7bb935c777cfc633bd5ac53178dad7e"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/revision-cuatro-variantes.jpg",
+      "bytes": 628248,
+      "sha256": "7c45b4534f09f74b93082ab16e65141daff05eb84a854f4978a0c58c13339ed9"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/variantes-solo-arte/verificacion.json",
+      "bytes": 753,
+      "sha256": "93a5d2efad9ff44f2c4d03e7b7d55a017af48852faf8f62463410d31a61b2a87"
+    },
+    {
+      "path": "variantes-27/sacerdote-muestras-hipatia-2k-v1/verificacion-muestras.json",
+      "bytes": 334,
+      "sha256": "0979e2449c91ed4d89de617c4fda176e1ca416dfdb1c1308003c0f51686f2dfa"
+    }
+  ],
+  "releaseFiles": []
+}

@@ -1,0 +1,22 @@
+ANATOMICAL POSE CORRECTION of the attached approved zombie King Arthur trading card. The previous edit left Arthur standing with a boot on a rock and a raised knee; the USER REJECTED that pose. The user specifically requires his KNEE TO BE RESTING ON THE GROUND, consistent with the length of his arms and the torso.
+
+CRITICAL REQUIRED VISIBLE CHANGE: replace the raised foreground leg and the boot planted on the front rock with a true GROUNDED KNEELING posture. Arthur must be KNEELING ON THE EARTH beside the sword stone, not perched on a rock, not squatting, not sitting on an invisible seat.
+- Keep the existing head/face/crown, shoulders and hands on the sword approximately in their current illustration positions.
+- His pelvis sits LOWER and BEHIND the chest, hips connected clearly to the torso.
+- The foreground THIGH slopes DOWN from the hip to a knee that physically CONTACTS THE LOW GROUND near the bottom right of the artwork.
+- The armored KNEECAP IS ON THE GROUND. Make contact unmistakable: lower edge of knee guard meets the soil/flat ground, subtle compression and contact shadow beneath it. A small flat patch of soil must be visible around this grounded knee.
+- The CALF folds BACKWARDS behind that knee toward the rear under the cloak; boot trails behind close to the ground, partially hidden naturally by the cape. NO upright shin ending in a boot on the front rock.
+- The other knee can also be on the ground and occluded behind the visible leg and cape. BOTH KNEES DOWN is fine and preferred. Do NOT retain any lifted lunge knee.
+- Retain one central rough rock with the sword embedded in it, but the knight's knee rests on ground NEXT TO that rock, NOT on top of it. The rock occupies left/center, kneeling Arthur occupies right.
+- Adjust the lower torso, pelvis, cape folds and ground as necessary to make this grounded kneeling stance anatomically plausible. Upper arms and forearms natural in length, elbows modestly bent, both hands grip the hilt naturally. Normal thigh length and knee joint placement, consistent perspective and body scale.
+- Frame the entire grounded knee and enough surrounding ground ABOVE the rules panel so it can be verified visually; do not hide the knee-ground contact behind the rules panel or flavor text.
+
+Keep the same hyperrealistic undead King Arthur: aged auburn hair, damaged crown, gray desiccated zombie face, turquoise spectral eyes, ornate tarnished gold/steel armor, tattered crimson cape, moonlit ruined castle, luminous sword, tasteful magical ribbons and sparkles ONLY inside illustration. No extra gore. Preserve head likeness and existing detailed atmospheric style. This is primarily a posture correction, not a new unrelated scene.
+
+EXACTLY PRESERVE the original-order CARD UI: gold/silver ornate frame; upper-left red shield "4"; small "Caballero" directly below strength; upper-right gold coin "4"; LEFT vertical name "REY ARTURO PENDRAGÓN", reading bottom to top; flavor lower left above rules; bottom ivory rules panel with purple dragon emblem ON THE RIGHT INSIDE panel; footer "ILUSTRADOR: MUNRRAK" left and "LPB4 · 071/320 R" right. No new type stripe or layout change, no glows on interface.
+
+Verbatim rules:
+"Única. Tus demás Aliados de raza Caballero ganan 2 a la fuerza. Cuando entra en juego, puedes jugar un Aliado o Arma de coste 2 o menos de tu Cementerio sin pagar su coste. En cada Fase de Agrupación, tu oponente bota 2 cartas."
+Verbatim flavor:
+"Un Rey, una Espada, una corona y el destino de la humanidad sobre sus hombros."
+Full single flat portrait card, all corners visible, maintain aspect and fine image detail. FINAL CHECK before output: Is the visible armored KNEE physically resting on the ground, with calf folded backward and no raised boot on the rock? That is mandatory.

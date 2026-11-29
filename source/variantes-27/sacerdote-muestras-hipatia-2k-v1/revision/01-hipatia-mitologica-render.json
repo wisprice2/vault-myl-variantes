@@ -1,0 +1,24 @@
+{
+  "id": "01",
+  "slug": "hipatia-mitologica",
+  "png": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-27\\sacerdote-muestras-hipatia-2k-v1\\cartas-2k\\01-hipatia-mitologica.png",
+  "bleed": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-27\\sacerdote-muestras-hipatia-2k-v1\\sangrado-3mm\\01-hipatia-mitologica-sangrado.png",
+  "svg": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-27\\sacerdote-muestras-hipatia-2k-v1\\editables\\01-hipatia-mitologica.svg",
+  "pixels": [
+    2160,
+    3017
+  ],
+  "bleedPixels": [
+    2366,
+    3223
+  ],
+  "dpi": 870.8571428571428,
+  "nativeArt": [
+    1062,
+    1482
+  ],
+  "artResampled": true,
+  "abilityLines": 4,
+  "abilityExact": "En tu Fase de Vigilia, una vez por turno, puedes convertir un Tótem que controles en un Aliado Indestructible de fuerza igual a su coste hasta la Fase Final.",
+  "sha256": "815ff221ac0bb4197082ce05386b358a56aa81c2947d0d2a9ee1dce2c4e0fc71"
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "name": "03-hipatia-acuarela.png",
+    "pixels": [
+      2160,
+      3010
+    ],
+    "nativePixels": [
+      1062,
+      1480
+    ],
+    "nativePreserved": true
+  },
+  {
+    "name": "04-hipatia-mosaico-egipcio.png",
+    "pixels": [
+      2160,
+      3012
+    ],
+    "nativePixels": [
+      1062,
+      1481
+    ],
+    "nativePreserved": true
+  },
+  {
+    "name": "05-hipatia-celestial.png",
+    "pixels": [
+      2160,
+      2996
+    ],
+    "nativePixels": [
+      1065,
+      1477
+    ],
+    "nativePreserved": true
+  },
+  {
+    "name": "06-hipatia-oscura.png",
+    "pixels": [
+      2160,
+      3012
+    ],
+    "nativePixels": [
+      1062,
+      1481
+    ],
+    "nativePreserved": true
+  }
+]

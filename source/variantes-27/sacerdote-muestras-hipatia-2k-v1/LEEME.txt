@@ -1,0 +1,14 @@
+MUESTRAS DE HIPATIA - DOS VARIANTES PARA ELEGIR
+
+A: Pintura mitológica cálida, marfil, turquesa y oro, según el Oberón aportado.
+B: Pintura gótica, negro, violeta y oro envejecido, luz lunar.
+
+Ambas: borde amarillo uniforme y difuso; misma pose, fuerza2/coste3, raza Sacerdote y habilidad de referencia ARAX26/36.
+Referencia oficial: https://blog.myl.cl/wp-content/uploads/2026/08/ARAX_26.png
+
+Se han producido SOLAMENTE estas dos muestras. No se generaron las demás cartas del mazo Sacerdote.
+
+PNG finales 2160x3017px; ilustraciones nativas1062x1482px ampliadas al componer; textos tipográficos independientes. PNG con sangrado2366x3223px ySVG editable incluidos.
+Generación y edición creativa mediante image_gen integrada; prompts en carpeta prompts.
+Narrativa breve adaptada de la referencia, marcada en metadatos y sin rótulo visible.
+Edición personal NO OFICIAL.

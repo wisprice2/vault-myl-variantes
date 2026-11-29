@@ -1,0 +1,15 @@
+Create one complete personal fantasy trading card for Rey Arturo Pendragón as CLASSICAL MYTHOLOGICAL OIL PAINTING, using TWO input images with distinct roles.
+
+IMAGE 1 is the PRIMARY ART DIRECTION AND SCENE reference: a windswept long-haired medieval hero in gold engraved armour and chainmail, crimson cloak, hands upon the hilt of a sword embedded in rugged stone, distant castles and mountains, dramatic cloudy blue-gray sky. Capture its genuine oil-painted character: visible expressive brush marks, canvas texture, glazed pigments, scumbled clouds, atmospheric depth, muted earth golds, vermilion/crimson cloth, blue-gray shadows. The scene should feel like a romantic mythological painting from a fine-art gallery. Do NOT make it glossy photography, CGI, comic, anime or shiny digital key art. Create an original painterly rendition of this sword-in-the-stone scene in portrait composition, not a pasted square picture. Arthur is an adult auburn-haired lightly bearded noble hero with crimson cloak and richly engraved antique gold armor; show thoughtful solemn resolve, beautifully painted expressive hands correctly gripping the single sword hilt, sword blade continuous entering one rock, with a turreted castle visible in the misty distance. Keep painterly marks conspicuous at card viewing size.
+
+IMAGE 2 is ONLY the APPROVED CARD TEMPLATE reference. Preserve its ornate gold-and-silver frame, RED FORCE SHIELD "4" at upper left, GOLD COST COIN "4" at upper right, one vertical title on LEFT margin reading BOTTOM TO TOP, its lower type stripe, ivory rules panel, bottom purple dragon emblem and bottom footer plaques. Replace only the illustration with the new mythological painting. Adapt inner gold patina subtly to harmonize with painterly artwork but maintain recognizable same frame and typography. Do not reuse the pointing-at-castle scene from image2.
+
+EXACT TYPOGRAPHY:
+Left vertical title "REY ARTURO PENDRAGÓN" (one rotated line, bottom to top, fit below left red 4 and above type stripe). No horizontal title.
+Type stripe: "ALIADO · CABALLERO".
+Bottom left footer: "ILUSTRADOR: MUNRRAK".
+Bottom right footer: "LPB4 · 071/320 R".
+Ivory high contrast rules panel, preserve readable and verbatim:
+"Única. Tus demás Aliados de raza Caballero ganan 2 a la fuerza. Cuando entra en juego, puedes jugar un Aliado o Arma de coste 2 o menos de tu Cementerio sin pagar su coste. En cada Fase de Agrupación, tu oponente bota 2 cartas."
+
+One flat full card front, portrait approximately 63:88 aspect, all corners visible, no outside canvas or tabletop, no comparison sheet. Highest available native detail; request 3840-pixel long edge if supported. Carefully balanced painted scene with no face or hands behind text. No new stats, extra flavor text, official logos, extra lettering or watermarks. This is a new ART VARIANT retaining the approved card's exact gameplay and footer credit.

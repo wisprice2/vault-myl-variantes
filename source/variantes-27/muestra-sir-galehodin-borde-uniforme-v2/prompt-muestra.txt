@@ -1,0 +1,30 @@
+EDIT ONLY the approved SIR GALEHODIN ZOMBIE sample in IMAGE 1. Produce ONE revised sample, not a set.
+IMAGE 1 = EDIT TARGET: seamless border sample, title already moved down/centered.
+IMAGE 2 = ORIGINAL CARD, authoritative reference for the TWO ORIGINAL UPPER VALUE LOGOS only.
+IMAGE 3 = typography/orientation reference for the tiny vertical copyright text.
+
+Apply these three precise changes:
+
+A. ORIGINAL VALUE ICONS, NOT CUSTOM DECORATIVE BADGES.
+Replace IMAGE 1's large ornate red strength badge and large ornate gold cost badge with faithful high-resolution renditions of the actual ORIGINAL MYL ICONS in IMAGE 2.
+- FORCE upper LEFT: the original SIMPLE RED SHIELD silhouette, thin light/silver outline, original subtle dragon/serpent background motif and original bold italic WHITE numeral "2". NO laurel wreath, no gold leaf branches, no extra heraldic ornament, no invented logo. Copy the shield's actual recognizable geometry and typographic treatment from IMAGE 2. Approximately 12–13% of card width; maintain upper-left location. Keep "Caballero" immediately beneath this shield.
+- COST upper RIGHT: the original DOUBLE GOLD RING coin/orb with original swirling gold embossed interior and original WHITE italic numeral "3" with dark shadow, as IMAGE 2. NO black upright numeral, NO laurel wreath, NO invented radial crest. Approximately 12–13% of card width, upper-right position.
+Keep their actual values 2 and 3. These icons should immediately read as the ORIGINAL game icons, not new interpretations.
+
+B. UNIFORM WHITE EDGE AROUND THE ENTIRE CARD.
+The soft white border of IMAGE 1 must be equally WHITE and equally THICK continuously on TOP, BOTTOM, LEFT, RIGHT AND ROUNDED CORNERS. Use a narrow even white band approximately 2% of the SHORT card dimension (roughly 20px on a 1060px wide card), with the same soft 15–20px feathered transition inward into the artwork on every side. White must not become gray/dark on any side or disappear along the top. No wide fog patch at bottom, no extra-thick corner cloud, no irregular border width. The illustration must still organically blend into this uniform feathered white edge. NO drawn gold/silver rectangular perimeter frame, NO hard inner rectangular boundary. Preserve the approved seamless artwork treatment. The bottom ivory rules cloud/panel can remain its own soft interior region; do not confuse it with outer border thickness.
+
+C. VERTICAL TEXT AT THE RIGHT EDGE BELOW THE GOLD COST ICON.
+Add EXACT text:
+"© SALO S.A. TODOS LOS DERECHOS RESERVADOS"
+Small narrow clean sans-serif typography, rotated 90 degrees reading BOTTOM TO TOP, like IMAGE 3. Place it right beside the RIGHT physical edge, tucked into the narrow border region, directly BELOW the gold cost icon, beginning around 15% of card height and extending downward only into the upper/middle right edge. Keep an inset of about 1–1.5% of card width so no letters clip. Use DARK CHARCOAL lettering for readability against the white border. It must be discreet but readable. Spell SALO and TODOS LOS DERECHOS RESERVADOS exactly. Use ©, not (c). Do not substitute Fenix, year, brand or other copyright wording.
+
+PRESERVE EVERY OTHER APPROVED ELEMENT:
+- Same hyperrealistic zombie knight, dark curly hair, cyan eyes, blue/gold lion shield, lance, cloak, castle and existing tasteful glints INSIDE artwork only.
+- Same approved LEFT vertical title "SIR GALEHODIN", centered around the middle of the card and separated from the force/race area. Do not move it back up or make a horizontal title.
+- Small "Caballero" directly below strength.
+- Same lower-left flavor: "Llevaba en la sangre la nobleza de Gaunes, sobrino del gigante Galehaut y la sombra de Lancelot."
+- Same soft ivory ability area, disconnected small gold corner flourishes, purple dragon emblem inside its RIGHT side.
+- Exact ability: "Sólo puedes tener un Sir Galehodin en juego. Mientras este Aliado esté en juego, jugar Aliados Sir te cuesta 1 Oro menos."
+- Bottom left "ILUSTRADOR: MUNRRAK", bottom right "CRPB26 · 10/144".
+No new type band, no plaques, no metallic enclosing frame, no extra new text, no watermark, no mechanics changes. One whole flat portrait card, rounded corners, no external mat/background/tabletop, same aspect as image1. Highest native detail.

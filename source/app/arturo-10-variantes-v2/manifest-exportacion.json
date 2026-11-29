@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "01-medieval-hiperrealista",
+    "style": "FANTASÍA MEDIEVAL HIPERREALISTA",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-dc4e2622-565e-41a2-a2bc-2bd8d39afd2b.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\01-medieval-hiperrealista-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\01-medieval-hiperrealista-4k-reescalado.png"
+  },
+  {
+    "slug": "02-fantasia-oscura",
+    "style": "FANTASÍA OSCURA",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-3a35fa52-9f79-436f-aa0e-93ec65e8a821.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\02-fantasia-oscura-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\02-fantasia-oscura-4k-reescalado.png"
+  },
+  {
+    "slug": "03-epica-cinematografica",
+    "style": "ÉPICA CINEMATOGRÁFICA",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-d197249c-39e5-43de-8645-2392b5909a65.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\03-epica-cinematografica-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\03-epica-cinematografica-4k-reescalado.png"
+  },
+  {
+    "slug": "04-pintura-mitologica",
+    "style": "PINTURA MITOLÓGICA CLÁSICA",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-b0115242-38ab-437a-919a-367d52767fc3.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\04-pintura-mitologica-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\04-pintura-mitologica-4k-reescalado.png"
+  },
+  {
+    "slug": "05-full-art-premium",
+    "style": "FULL ART PREMIUM",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-deca1ebd-cd28-4769-af13-97438cf80832.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\05-full-art-premium-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\05-full-art-premium-4k-reescalado.png"
+  },
+  {
+    "slug": "06-caricatura-premium",
+    "style": "CARICATURA DE COLECCIÓN",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-cc40f8e9-bdc7-4bd8-a26a-3648e501458e.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\06-caricatura-premium-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\06-caricatura-premium-4k-reescalado.png"
+  },
+  {
+    "slug": "07-comic-novela-grafica",
+    "style": "CÓMIC / NOVELA GRÁFICA",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-d816dbe4-8e7b-4112-8ede-d59eaf8e08cf.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\07-comic-novela-grafica-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\07-comic-novela-grafica-4k-reescalado.png"
+  },
+  {
+    "slug": "08-cel-shading-cartoon",
+    "style": "CEL-SHADING / CARTOON ÉPICO",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-12342f77-4011-42df-8b6f-7ca9ea03ad79.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\08-cel-shading-cartoon-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\08-cel-shading-cartoon-4k-reescalado.png"
+  },
+  {
+    "slug": "09-anime-premium",
+    "style": "ANIME PREMIUM",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-b9a0f47c-9540-45b1-8db6-4b48760f9803.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\09-anime-premium-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\09-anime-premium-4k-reescalado.png"
+  },
+  {
+    "slug": "10-hibrido-premium",
+    "style": "HÍBRIDO PINTURA + CÓMIC",
+    "source": "C:\\Users\\T-800\\.codex\\generated_images\\01a21a19-8871-7f22-93b9-c7838d3c960f\\exec-cbb2dc44-b87d-4fe0-96e1-10a65ce251ee.png",
+    "original": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\10-hibrido-premium-original.png",
+    "export": "C:\\Users\\T-800\\Documents\\ChatGPT\\kaleido\\outputs\\myl-personalizado\\2026-11-26\\arturo-10-variantes-v2\\10-hibrido-premium-4k-reescalado.png"
+  }
+]

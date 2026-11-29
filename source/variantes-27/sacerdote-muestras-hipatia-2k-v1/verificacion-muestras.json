@@ -1,0 +1,11 @@
+{
+  "scope": "Sólo dos variantes de Hipatia para elección, no producción del mazo completo.",
+  "variants": 2,
+  "pixels": [
+    2160,
+    3017
+  ],
+  "border": "Amarillo uniforme y difuso",
+  "rulesTextExact": true,
+  "review": "Visual propia de manos, pose y composición; control de dimensiones, texto SVG y hashes."
+}

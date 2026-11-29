@@ -1,0 +1,22 @@
+Make ONE standalone premium personal trading card: ZOMBIE REY ARTURO PENDRAGÓN, photorealistic dark fantasy with beautiful luminous effects.
+
+IMAGE 1: approved custom Arthur card, used for the gold/silver ornamental frame design, subject pose (king leaning over sword embedded in a stone, castle in distance), crimson cloak, golden armour, and restrained prismatic glints ONLY INSIDE ARTWORK. Transform its hero into an unmistakable undead ZOMBIE with extreme lifelike material detail: pale cold gray-green cracked desiccated skin, sunken cheeks, visibly undead face, hollow luminous turquoise eyes, old weathered auburn hair and beard, tarnished engraved golden armor, ragged crimson cape, skeletal-looking fingers gripping the sword. Cinematic realistic horror portrait, menacing and tragic regal expression; no cartoon, no anime, no oil-paint brushwork for this version. Not a clean handsome living man with only colored eyes. Subtle skin decay and aged damage, no excessive gore, no exposed internal organs. Keep recognizably King Arthur; small damaged royal crown allowed. Moonlit ruined Camelot and stormy sky, legendary sword glowing white-gold and spectral turquoise where it enters the stone, controlled tiny gold sparkles and thin prismatic cyan/violet ribbons within the scene, realistic metal and wet highlights, cinematic depth.
+
+IMAGE 2: ORIGINAL OFFICIAL CARD, used as STRICT LAYOUT MAP. The user corrected the custom layout: ORIGINAL ORDER OF ELEMENTS MUST BE KEPT. This takes priority over any wrong layout in IMAGE 1.
+Layout MUST be:
+- RED FORCE SHIELD with numeral "4" at upper LEFT.
+- Immediately UNDER this red strength shield, small elegant italic text "Caballero". It belongs directly below the strength, as in original IMAGE 2.
+- GOLD COST COIN with numeral "4" at upper RIGHT.
+- Name "REY ARTURO PENDRAGÓN" vertically along LEFT side, rotated 90 degrees, reading BOTTOM TO TOP, beginning BELOW the small "Caballero" label; entirely fit above ability panel.
+- Illustration extends between these original upper elements and the bottom ability panel.
+- Bottom ivory ability panel with clear dark serif rules text on LEFT and the PURPLE dragon race emblem INSIDE THE RIGHT SIDE OF THAT PANEL, matching original IMAGE 2 placement. DO NOT put the dragon emblem at bottom center.
+- Tiny bottom footer "ILUSTRADOR: MUNRRAK" at LEFT; "LPB4 · 071/320 R" at RIGHT.
+- NO "ALIADO · CABALLERO" stripe between art and rules. REMOVE that stripe from image1 completely. NO other type stripe, NO horizontal nameplate, NO center footer badge. These were earlier layout mistakes and must not appear.
+- Retain ornate restrained gold-and-silver border aesthetics but original spatial order of elements. No decorative objects covering the race label or text.
+
+Exact rules, no gameplay changes:
+"Única. Tus demás Aliados de raza Caballero ganan 2 a la fuerza. Cuando entra en juego, puedes jugar un Aliado o Arma de coste 2 o menos de tu Cementerio sin pagar su coste. En cada Fase de Agrupación, tu oponente bota 2 cartas."
+Original flavor text in lower LEFT of artwork, above rules, as image2, small ivory serif with dark contrast:
+"Un Rey, una Espada, una corona y el destino de la humanidad sobre sus hombros."
+
+The gold frame, text, "Caballero" label, rules panel and number badges get NO new glow, NO rainbow coating, NO glitter; all magical lighting confined to artwork. Do not copy retailer watermarks, old illustrator credit or official logo from image2. Single whole flat card front, portrait approximately 63:88, complete corners and inset safety, maximum native quality, request 3840-pixel long edge if supported.

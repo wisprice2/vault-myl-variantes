@@ -1,0 +1,7 @@
+OBERON — 10 VARIANTES DE UNA SOLA CARTA FAERIE
+Generadas con image_gen integrado. Se conservan fuerza 3, coste 4, raza Faerie, habilidad y codigo CRPB26 31/144 de la referencia.
+La frase narrativa esta abreviada al extracto: Rey de encantos, canciones y leyendas.
+originales: 10 PNG nativos. 4k: 10 PNG reescalados por interpolacion a 3840 pixeles de alto, preservando proporcion.
+Abrir Galeria-Oberon-10-Variantes.html para comparar dos versiones y descargar las imagenes individuales.
+Mantener las carpetas originales y 4k junto al HTML.
+Las instrucciones completas de cada estilo y la referencia estan en prompts-y-referencia.json.

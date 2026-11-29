@@ -1,0 +1,250 @@
+[
+  {
+    "id": "01",
+    "slug": "sir-galehodin",
+    "name": "Sir Galehodin",
+    "quantity": 3,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/sir-galehodin-crpb26-caballero"
+  },
+  {
+    "id": "02",
+    "slug": "sir-tor",
+    "name": "Sir Tor",
+    "quantity": 3,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/sir-tor-crpb26-caballero"
+  },
+  {
+    "id": "03",
+    "slug": "sir-persival",
+    "name": "Sir Persival",
+    "quantity": 3,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/sir-persival-crpb26-caballero"
+  },
+  {
+    "id": "04",
+    "slug": "sir-owen",
+    "name": "Sir Owen",
+    "quantity": 2,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/sir-owen-crpb26-caballero-rework"
+  },
+  {
+    "id": "05",
+    "slug": "melisende",
+    "name": "Melisende",
+    "quantity": 2,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/melisende-crpb26-caballero-arte-alternativo"
+  },
+  {
+    "id": "06",
+    "slug": "melchor",
+    "name": "Melchor",
+    "quantity": 2,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/melchor-lbpb25"
+  },
+  {
+    "id": "07",
+    "slug": "yvain-del-leon",
+    "name": "Yvain del León",
+    "quantity": 2,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/yvain-del-leon-lpb-40-real"
+  },
+  {
+    "id": "08",
+    "slug": "sir-lamorak",
+    "name": "Sir Lamorak",
+    "quantity": 1,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/sir-lamorak"
+  },
+  {
+    "id": "09",
+    "slug": "sir-gaheris",
+    "name": "Sir Gaheris",
+    "quantity": 1,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/sir-gaheris-crpb26-caballero"
+  },
+  {
+    "id": "10",
+    "slug": "sir-bleoberis",
+    "name": "Sir Bleoberis",
+    "quantity": 1,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/sir-bleoberis-crpb26-caballero"
+  },
+  {
+    "id": "11",
+    "slug": "lady-rachel",
+    "name": "Lady Rachel",
+    "quantity": 1,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/lady-rachel-crpb26-caballero-rework"
+  },
+  {
+    "id": "12",
+    "slug": "rey-arturo-pendragon",
+    "name": "Rey Arturo Pendragón",
+    "quantity": 1,
+    "type": "Aliado",
+    "url": "https://mylserena.cl/rey-arturo-pendragon-rework-lpb-40-real"
+  },
+  {
+    "id": "13",
+    "slug": "espada-larga",
+    "name": "Espada Larga",
+    "quantity": 3,
+    "type": "Arma",
+    "url": "https://mylserena.cl/espada-larga-lpb-40-real"
+  },
+  {
+    "id": "14",
+    "slug": "bec-de-corbin",
+    "name": "Bec de Corbin",
+    "quantity": 2,
+    "type": "Arma",
+    "url": "https://mylserena.cl/bec-de-corbin-lpb-40-real"
+  },
+  {
+    "id": "15",
+    "slug": "escudo-tryamour",
+    "name": "Escudo Tryamour",
+    "quantity": 1,
+    "type": "Arma",
+    "url": "https://mylserena.cl/escudo-tryamour-juego-organizado"
+  },
+  {
+    "id": "16",
+    "slug": "martillo-de-galehaut",
+    "name": "Martillo de Galehaut",
+    "quantity": 1,
+    "type": "Arma",
+    "url": "https://mylserena.cl/martillo-de-galehaut-crpb26-caballero"
+  },
+  {
+    "id": "17",
+    "slug": "bola-de-fuego",
+    "name": "Bola de Fuego",
+    "quantity": 2,
+    "type": "Talismán",
+    "url": "https://mylserena.cl/bola-de-fuego-lpb-40-set-clasico"
+  },
+  {
+    "id": "18",
+    "slug": "fe-sin-limites",
+    "name": "Fe sin Límites",
+    "quantity": 1,
+    "type": "Talismán",
+    "url": "https://mylserena.cl/fe-sin-limites-lpb-40-set-clasico"
+  },
+  {
+    "id": "19",
+    "slug": "toque-de-persival",
+    "name": "Toque de Persival",
+    "quantity": 1,
+    "type": "Talismán",
+    "url": "https://mylserena.cl/toque-de-persival-lpb-40-real"
+  },
+  {
+    "id": "20",
+    "slug": "cuna-de-dragones",
+    "name": "Cuna de Dragones",
+    "quantity": 1,
+    "type": "Talismán",
+    "url": "https://mylserena.cl/cuna-de-dragones-rework-lpb-40-real"
+  },
+  {
+    "id": "21",
+    "slug": "desafiar-a-arturo",
+    "name": "Desafiar a Arturo",
+    "quantity": 1,
+    "type": "Talismán",
+    "url": "https://mylserena.cl/desafiar-a-arturo-tkpb26-desafio"
+  },
+  {
+    "id": "22",
+    "slug": "mercaderes",
+    "name": "Mercaderes",
+    "quantity": 2,
+    "type": "Oro",
+    "url": "https://mylserena.cl/mercaderes-lpb-40-set-clasico"
+  },
+  {
+    "id": "23",
+    "slug": "corona-de-arturo",
+    "name": "Corona de Arturo",
+    "quantity": 2,
+    "type": "Oro",
+    "url": "https://mylserena.cl/corona-de-arturo-lpb-40-cortesana"
+  },
+  {
+    "id": "24",
+    "slug": "herrero",
+    "name": "Herrero",
+    "quantity": 2,
+    "type": "Oro",
+    "url": "https://mylserena.cl/herrero-rework-tkpb26-desafio"
+  },
+  {
+    "id": "25",
+    "slug": "carnwennan",
+    "name": "Carnwennan",
+    "quantity": 2,
+    "type": "Oro",
+    "url": "https://mylserena.cl/carnwennan-lpb-40-real"
+  },
+  {
+    "id": "26",
+    "slug": "estrella-de-belen",
+    "name": "Estrella de Belén",
+    "quantity": 2,
+    "type": "Oro",
+    "url": "https://mylserena.cl/estrella-de-belen-lbpb25"
+  },
+  {
+    "id": "27",
+    "slug": "codex-arturicus",
+    "name": "Codex Arturicus",
+    "quantity": 1,
+    "type": "Oro",
+    "url": "https://mylserena.cl/codex-arturicus-lpb-40-set-clasico"
+  },
+  {
+    "id": "28",
+    "slug": "cruz-templaria",
+    "name": "Cruz Templaria",
+    "quantity": 1,
+    "type": "Oro",
+    "url": "https://mylserena.cl/cruz-templaria-lpb-40-set-clasico"
+  },
+  {
+    "id": "29",
+    "slug": "diadema-feerica",
+    "name": "Diadema Feérica",
+    "quantity": 1,
+    "type": "Oro",
+    "url": "https://mylserena.cl/diadema-feerica-lpb-40-real"
+  },
+  {
+    "id": "30",
+    "slug": "caballeros",
+    "name": "Caballeros",
+    "quantity": 1,
+    "type": "Oro",
+    "url": "https://mylserena.cl/caballeros-crpb-caballero"
+  },
+  {
+    "id": "31",
+    "slug": "oro-inicial",
+    "name": "Oro Inicial",
+    "quantity": 1,
+    "type": "Oro",
+    "url": "https://mylserena.cl/oro-inicial-aniversario-de-ra-vasalla"
+  }
+]

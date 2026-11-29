@@ -1,0 +1,18 @@
+EDIT THE ATTACHED CARD with one clear composition change requested by the user: ZOOM IN ON THE KING'S UPPER BODY SO NO LEGS ARE VISIBLE.
+
+Keep the complete CARD FRAME AND TYPOGRAPHY at exactly the same scale and positions. Zoom/recompose ONLY THE ILLUSTRATION inside the art window into a dramatic HALF-LENGTH PORTRAIT. Arthur's crowned zombie head, shoulders, chest, forearms and BOTH HANDS gripping the sword fill the scene. Bottom of the artwork cuts the character around his WAIST / lower breastplate, ABOVE THE HIPS. NO legs, NO thighs, NO knees, NO boots and NO visible lower-body pose. Do not hide a knee behind another object while retaining the distant full-body composition: bring the camera clearly closer. The face should be noticeably larger and more detailed than in the input. The torso and shoulders should fill the RIGHT and center of the illustration. Keep the sword hilt and both hands clearly in view, natural arm proportions and elbow bends. The blade continues down and out of the artwork at its bottom. A small suggestion of stone at bottom LEFT is optional, but a whole sword-in-stone rock and full-body view are NOT necessary. The emphasis is his face, hands, engraved breastplate, shoulders, crimson cape and glowing legendary sword. Ruined castle and moon become atmospheric background behind shoulders. Preserve the same recognizable undead face, aged auburn hair/beard, damaged gold crown, cracked desiccated skin and turquoise eyes. Hyperrealistic cinematic zombie fantasy, exquisite realistic metal and cloth, no painterly/cartoony restyling. Maintain the existing tasteful sword glow and thin prismatic light ribbons ONLY INSIDE ARTWORK.
+
+ALL UI and text remain unchanged:
+- red shield upper left with "4".
+- small italic "Caballero" immediately under the shield.
+- gold cost coin upper right "4".
+- left vertical name "REY ARTURO PENDRAGÓN" bottom to top.
+- original flavor text in lower LEFT of the illustration, on dark negative space, not over face/hands:
+"Un Rey, una Espada, una corona y el destino de la humanidad sobre sus hombros."
+- bottom ivory ability panel with the purple dragon emblem INSIDE its RIGHT side.
+- exact ability:
+"Única. Tus demás Aliados de raza Caballero ganan 2 a la fuerza. Cuando entra en juego, puedes jugar un Aliado o Arma de coste 2 o menos de tu Cementerio sin pagar su coste. En cada Fase de Agrupación, tu oponente bota 2 cartas."
+- bottom left "ILUSTRADOR: MUNRRAK".
+- bottom right "LPB4 · 071/320 R".
+- ornate gold/silver border, no new glows on frame or text, no new type stripe, no horizontal title.
+Do NOT enlarge/crop the whole card. Keep all card corners visible and all interface intact, portrait aspect as input, maximum native detail. Only the interior artwork has the closer half-body camera framing. Mandatory check: absolutely zero visible knees, legs, thighs, boots or lower body.

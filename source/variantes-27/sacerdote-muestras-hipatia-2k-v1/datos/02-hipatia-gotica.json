@@ -1,0 +1,41 @@
+{
+  "name": "Hipatia",
+  "type": "Aliado",
+  "race": "Sacerdote",
+  "quantity": 3,
+  "force": 2,
+  "cost": 3,
+  "code": "ARAX · 26/36",
+  "rarity": "No indicada en la impresión",
+  "url": "https://blog.myl.cl/wp-content/uploads/2026/08/ARAX_26.png",
+  "ability": "En tu Fase de Vigilia, una vez por turno, puedes convertir un Tótem que controles en un Aliado Indestructible de fuerza igual a su coste hasta la Fase Final.",
+  "story": "Su saber unió las estrellas y las matemáticas; su legado aún desafía el olvido.",
+  "storyType": "adapted",
+  "storyX": 270,
+  "storyWidth": 880,
+  "storyFont": 50,
+  "storyBottom": 2280,
+  "reference": "C:/Users/T-800/Documents/ChatGPT/kaleido/outputs/myl-personalizado/2026-11-27/sacerdote-muestras-hipatia-2k-v1/referencias/hipatia-oficial.png",
+  "forceCrop": [
+    26,
+    5,
+    129,
+    151
+  ],
+  "forceShape": "ra",
+  "costCrop": [569, 27, 679, 132],
+  "badgeCrop": [
+    590,
+    768,
+    664,
+    841
+  ],
+  "badgeW": 230,
+  "badgeH": 230,
+  "badgeX": 1754,
+  "badgeY": 2490,
+  "id": "02",
+  "slug": "hipatia-gotica",
+  "variant": "Gótica",
+  "art": "C:/Users/T-800/Documents/ChatGPT/kaleido/outputs/myl-personalizado/2026-11-27/sacerdote-muestras-hipatia-2k-v1/arte-nativo/02-hipatia-gotica.png"
+}
